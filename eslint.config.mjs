@@ -11,9 +11,6 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
-    // Exclude other projects stored in Downloads subfolder
-    "Downloads/**",
-    "Projects/**",
     "node_modules/**",
   ]),
 ]);
