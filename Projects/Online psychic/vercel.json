@@ -1,9 +1,0 @@
-{
-  "buildCommand": "cd \"Projects/Online psychic\" && npm run build",
-  "devCommand": "cd \"Projects/Online psychic\" && npm run dev",
-  "installCommand": "cd \"Projects/Online psychic\" && npm install",
-  "framework": "nextjs",
-  "regions": ["iad1"],
-  "rootDirectory": "Projects/Online psychic"
-}
-
